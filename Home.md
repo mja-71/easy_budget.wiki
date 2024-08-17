@@ -1,3 +1,4 @@
 Welcome to the easy_budget wiki!
 
-- continuous integration : ``
+in progress
+This wiki will contain some useful information to maintain the project
